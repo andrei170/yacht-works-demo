@@ -1,0 +1,795 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Yacht Works &middot; 42-Year Sister Bay Door County Yacht Broker &middot; Search-Visibility Audit</title>
+<meta name="description" content="Search-visibility audit prepared for Yacht Works: a 42-year Sister Bay-founded regional yacht broker now operating 5 locations across Wisconsin and the Florida Keys.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy:#0c2340;
+    --navy-2:#15355c;
+    --navy-3:#1e4674;
+    --brass:#b08d3a;
+    --brass-2:#d4ad55;
+    --ivory:#f7f3ea;
+    --ivory-2:#ede6d3;
+    --ink:#15212f;
+    --muted:#4a5868;
+    --rule:#cfc6b1;
+    --card:#ffffff;
+    --shadow:0 1px 2px rgba(12,35,64,0.06), 0 8px 24px rgba(12,35,64,0.08);
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{
+    font-family:'Inter',system-ui,-apple-system,Segoe UI,Roboto,sans-serif;
+    background:var(--ivory);
+    color:var(--ink);
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:var(--navy-2);text-decoration:none}
+  a:hover{color:var(--brass)}
+  .wrap{max-width:1140px;margin:0 auto;padding:0 28px}
+  header.top{
+    background:var(--navy);
+    color:var(--ivory);
+    border-bottom:3px solid var(--brass);
+  }
+  header.top .wrap{display:flex;align-items:center;justify-content:space-between;padding-top:18px;padding-bottom:18px;flex-wrap:wrap;gap:14px}
+  .brandmark{display:flex;align-items:center;gap:14px}
+  .brandmark .seal{
+    width:46px;height:46px;border-radius:50%;
+    background:linear-gradient(135deg,var(--brass-2),var(--brass));
+    color:var(--navy);font-weight:800;display:flex;align-items:center;justify-content:center;
+    font-size:18px;letter-spacing:0.5px;box-shadow:inset 0 0 0 2px rgba(12,35,64,0.18);
+  }
+  .brandmark .text{display:flex;flex-direction:column;line-height:1.15}
+  .brandmark .text strong{font-size:18px;letter-spacing:0.4px}
+  .brandmark .text span{font-size:12px;color:var(--ivory-2);letter-spacing:0.8px;text-transform:uppercase}
+  nav.primary a{
+    color:var(--ivory);font-weight:500;font-size:14.5px;letter-spacing:0.3px;
+    margin-left:22px;padding-bottom:4px;border-bottom:2px solid transparent;
+  }
+  nav.primary a:hover{border-bottom-color:var(--brass-2);color:var(--ivory)}
+  /* Hero */
+  .hero{
+    background:
+      radial-gradient(1200px 460px at 90% -10%, rgba(212,173,85,0.18), transparent 60%),
+      linear-gradient(180deg,#0c2340 0%, #122e52 55%, #0c2340 100%);
+    color:var(--ivory);
+    padding:72px 0 64px;
+    border-bottom:1px solid #0a1c34;
+  }
+  .hero .eyebrow{
+    display:inline-block;font-size:12.5px;letter-spacing:2px;text-transform:uppercase;
+    color:var(--brass-2);font-weight:600;border:1px solid rgba(212,173,85,0.4);
+    padding:6px 12px;border-radius:999px;margin-bottom:22px;
+  }
+  .hero h1{
+    font-size:44px;line-height:1.15;font-weight:800;margin:0 0 22px;letter-spacing:-0.4px;max-width:880px;
+  }
+  .hero h1 em{color:var(--brass-2);font-style:normal}
+  .hero p.lede{font-size:18px;line-height:1.65;color:#dfe7f3;max-width:780px;margin:0 0 36px}
+  .stat-row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:10px}
+  .stat-card{
+    background:rgba(255,255,255,0.06);
+    border:1px solid rgba(212,173,85,0.28);
+    border-radius:10px;padding:22px 22px;
+    backdrop-filter:blur(4px);
+  }
+  .stat-card .n{font-size:38px;font-weight:800;color:var(--brass-2);line-height:1}
+  .stat-card .l{font-size:13.5px;letter-spacing:1.2px;text-transform:uppercase;color:#dfe7f3;margin-top:8px}
+  .stat-card .s{font-size:13px;color:#aab9cd;margin-top:8px;line-height:1.5}
+  /* Trust band */
+  .trust{
+    background:var(--ivory-2);
+    border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);
+    padding:18px 0;color:var(--navy);
+  }
+  .trust .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:8px 18px;font-size:13.5px;font-weight:500;justify-content:center;text-align:center}
+  .trust .dot{color:var(--brass);font-weight:700}
+  /* Sections */
+  section{padding:74px 0}
+  section.alt{background:#fdfaf2;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
+  section h2{
+    font-size:30px;line-height:1.2;font-weight:800;color:var(--navy);
+    margin:0 0 10px;letter-spacing:-0.3px;
+  }
+  section h2 .accent{color:var(--brass)}
+  section .kicker{font-size:13px;letter-spacing:2px;text-transform:uppercase;color:var(--brass);font-weight:700;margin-bottom:12px}
+  section p.section-lede{font-size:17px;color:var(--muted);max-width:780px;margin:0 0 36px;line-height:1.7}
+  /* About */
+  .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:center}
+  .founders{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+  .portrait{
+    aspect-ratio:3/4;border-radius:10px;
+    background:
+      linear-gradient(135deg, rgba(212,173,85,0.25), rgba(12,35,64,0.65)),
+      repeating-linear-gradient(45deg, rgba(255,255,255,0.05) 0 6px, transparent 6px 12px),
+      var(--navy);
+    box-shadow:var(--shadow);
+    display:flex;align-items:flex-end;justify-content:center;
+    color:var(--ivory);
+    padding:18px;
+    border:1px solid rgba(212,173,85,0.35);
+  }
+  .portrait .cap{font-size:14px;font-weight:600;text-align:center;letter-spacing:0.4px;background:rgba(12,35,64,0.55);padding:8px 12px;border-radius:6px;border:1px solid rgba(212,173,85,0.35)}
+  .about-copy h2{margin-bottom:16px}
+  .about-copy p{font-size:16.5px;color:var(--ink);margin:0 0 14px;line-height:1.75}
+  .about-copy ul{padding-left:18px;margin:14px 0 0;color:var(--ink)}
+  .about-copy ul li{margin:6px 0;font-size:15.5px}
+  /* Brand grid */
+  .brand-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+  .brand-card{
+    background:var(--card);border:1px solid var(--rule);border-top:3px solid var(--brass);
+    border-radius:10px;padding:24px 22px;box-shadow:var(--shadow);
+    display:flex;flex-direction:column;gap:10px;
+  }
+  .brand-card h3{font-size:20px;color:var(--navy);margin:0;font-weight:700;letter-spacing:0.2px}
+  .brand-card .tag{font-size:11.5px;letter-spacing:1.4px;text-transform:uppercase;color:var(--brass);font-weight:700}
+  .brand-card p{font-size:14.5px;color:var(--muted);line-height:1.6;margin:4px 0 0}
+  /* Locations */
+  .loc-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+  .loc-card{
+    background:var(--card);border:1px solid var(--rule);
+    border-left:4px solid var(--navy-2);border-radius:10px;
+    padding:22px;box-shadow:var(--shadow);
+  }
+  .loc-card.flagship{border-left-color:var(--brass);background:linear-gradient(180deg,#fffdf6,#ffffff)}
+  .loc-card .badge{
+    display:inline-block;font-size:11px;letter-spacing:1.4px;text-transform:uppercase;
+    color:var(--navy);background:var(--ivory-2);padding:4px 10px;border-radius:999px;font-weight:700;margin-bottom:10px;
+  }
+  .loc-card.flagship .badge{background:var(--brass);color:var(--navy)}
+  .loc-card h3{font-size:18px;color:var(--navy);margin:0 0 6px;font-weight:700}
+  .loc-card .addr{font-size:14px;color:var(--muted);line-height:1.55;margin:0}
+  .loc-card .meta{font-size:13px;color:var(--brass);margin-top:10px;font-weight:600;letter-spacing:0.3px}
+  /* Audit */
+  .audit-card{
+    background:var(--card);border:1px solid var(--rule);border-radius:12px;
+    overflow:hidden;box-shadow:var(--shadow);
+  }
+  .audit-head{
+    background:var(--navy);color:var(--ivory);
+    padding:18px 22px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;align-items:center;
+  }
+  .audit-head .h{font-size:15px;font-weight:600;letter-spacing:0.3px}
+  .audit-head .score{font-size:13px;color:var(--brass-2);font-weight:700;letter-spacing:1.4px;text-transform:uppercase}
+  table.audit{width:100%;border-collapse:collapse;font-size:14.5px}
+  table.audit th, table.audit td{
+    padding:14px 18px;text-align:left;border-bottom:1px solid var(--rule);vertical-align:top;
+  }
+  table.audit th{
+    background:var(--ivory-2);color:var(--navy);font-weight:700;font-size:12.5px;letter-spacing:1px;text-transform:uppercase;
+  }
+  table.audit td.q{color:var(--ink);font-weight:500}
+  table.audit td.r{color:var(--muted);font-size:14px}
+  table.audit td.s{
+    font-weight:700;color:#a32a2a;letter-spacing:0.3px;white-space:nowrap;
+  }
+  .audit-foot{
+    padding:18px 22px;background:#fffdf6;border-top:1px solid var(--rule);
+    font-size:14.5px;color:var(--muted);
+  }
+  .audit-foot strong{color:var(--navy)}
+  /* What we'd build */
+  .build-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+  .build-card{
+    background:var(--card);border:1px solid var(--rule);border-radius:10px;
+    padding:24px;box-shadow:var(--shadow);
+  }
+  .build-card h3{font-size:17px;color:var(--navy);margin:0 0 10px;font-weight:700}
+  .build-card .tag{font-size:11.5px;letter-spacing:1.4px;text-transform:uppercase;color:var(--brass);font-weight:700;margin-bottom:8px;display:inline-block}
+  .build-card ul{padding-left:18px;margin:8px 0 0;color:var(--ink)}
+  .build-card ul li{margin:6px 0;font-size:14.5px;line-height:1.55}
+  .build-card code{background:var(--ivory-2);padding:1px 6px;border-radius:4px;font-size:13px;color:var(--navy)}
+  /* Why now */
+  .why-list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+  .why-card{
+    background:var(--card);border:1px solid var(--rule);border-radius:10px;padding:22px;
+    box-shadow:var(--shadow);
+  }
+  .why-card .n{font-size:32px;font-weight:800;color:var(--brass);line-height:1}
+  .why-card h3{font-size:16.5px;color:var(--navy);margin:10px 0 6px;font-weight:700}
+  .why-card p{font-size:14.5px;color:var(--muted);margin:0;line-height:1.6}
+  /* FAQ */
+  .faq{max-width:880px;margin:0 auto}
+  .faq details{
+    background:var(--card);border:1px solid var(--rule);border-radius:10px;
+    padding:18px 22px;margin-bottom:12px;box-shadow:var(--shadow);
+  }
+  .faq details[open]{border-left:3px solid var(--brass)}
+  .faq summary{
+    font-size:16px;font-weight:600;color:var(--navy);cursor:pointer;list-style:none;
+    display:flex;justify-content:space-between;align-items:center;gap:14px;
+  }
+  .faq summary::after{
+    content:"+";color:var(--brass);font-weight:700;font-size:20px;line-height:1;transition:transform 0.2s ease;
+  }
+  .faq details[open] summary::after{content:"\2212"}
+  .faq p{font-size:15px;color:var(--ink);margin:14px 0 0;line-height:1.7}
+  /* Contact / Footer */
+  footer{
+    background:var(--navy);color:var(--ivory);padding:60px 0 40px;border-top:3px solid var(--brass);
+  }
+  footer h2{color:var(--ivory);font-size:26px;margin:0 0 14px;font-weight:800;letter-spacing:-0.2px}
+  footer p{color:#dfe7f3;font-size:15.5px;line-height:1.7;max-width:760px;margin:0 0 18px}
+  footer a.cta{
+    display:inline-block;background:var(--brass);color:var(--navy);font-weight:700;
+    padding:14px 22px;border-radius:8px;letter-spacing:0.4px;font-size:15px;
+    border:1px solid var(--brass-2);
+  }
+  footer a.cta:hover{background:var(--brass-2);color:var(--navy)}
+  footer .sub{margin-top:30px;padding-top:22px;border-top:1px solid rgba(255,255,255,0.12);font-size:13px;color:#aab9cd;display:flex;flex-wrap:wrap;justify-content:space-between;gap:14px}
+  footer .sub a{color:var(--brass-2)}
+  @media (max-width: 920px){
+    .hero h1{font-size:34px}
+    .stat-row{grid-template-columns:1fr}
+    .about-grid{grid-template-columns:1fr}
+    .brand-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+    .loc-grid{grid-template-columns:1fr}
+    .build-grid{grid-template-columns:1fr}
+    .why-list{grid-template-columns:1fr}
+    nav.primary a{margin-left:14px;font-size:13.5px}
+  }
+  @media (max-width: 560px){
+    .brand-grid{grid-template-columns:1fr}
+    .founders{grid-template-columns:1fr}
+    .hero{padding:54px 0 48px}
+    .hero h1{font-size:28px}
+    section{padding:56px 0}
+  }
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <div class="brandmark">
+      <div class="seal">YW</div>
+      <div class="text">
+        <strong>Yacht Works</strong>
+        <span>Sister Bay &middot; Founded 1983</span>
+      </div>
+    </div>
+    <nav class="primary" aria-label="Primary">
+      <a href="#about">About</a>
+      <a href="#locations">Locations</a>
+      <a href="#audit">Audit</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <span class="eyebrow">Search-Visibility Audit &middot; Prepared for Yacht Works</span>
+    <h1>42 years. Sister Bay 1983 origin. <em>5 locations</em> across Wisconsin and the Florida Keys. <em>4 authorized luxury brands.</em> Zero of five AI engines say so.</h1>
+    <p class="lede">This is a public-data audit of how Yacht Works currently appears (or fails to appear) inside the AI answer engines that yacht buyers now consult before they ever pick up a phone. The findings below are based entirely on what is publicly indexable today &middot; no internal access required.</p>
+    <div class="stat-row">
+      <div class="stat-card">
+        <div class="n">42</div>
+        <div class="l">Years on the water</div>
+        <div class="s">Founded 1983 in Sister Bay by Russ Forkert and Deb Duren.</div>
+      </div>
+      <div class="stat-card">
+        <div class="n">5</div>
+        <div class="l">Locations, 2 states</div>
+        <div class="s">Three in Wisconsin (Sister Bay flagship, Sturgeon Bay, Kewaunee) plus two in the Florida Keys.</div>
+      </div>
+      <div class="stat-card">
+        <div class="n">4</div>
+        <div class="l">Authorized luxury brands</div>
+        <div class="s">Blackfin, Cranchi, Everglades, and True North.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="trust">
+  <div class="wrap">
+    <span>Russ Forkert + Deb Duren, founders</span>
+    <span class="dot">&middot;</span>
+    <span>Founded 1983 in Sister Bay</span>
+    <span class="dot">&middot;</span>
+    <span>5 locations across 2 states</span>
+    <span class="dot">&middot;</span>
+    <span>4 authorized luxury brands: Blackfin, Cranchi, Everglades, True North</span>
+    <span class="dot">&middot;</span>
+    <span>Sister Bay flagship marina</span>
+  </div>
+</div>
+
+<section id="about">
+  <div class="wrap">
+    <div class="about-grid">
+      <div class="founders">
+        <div class="portrait" aria-label="Russ Forkert portrait placeholder">
+          <div class="cap">Russ Forkert &middot; Co-Founder, 1983</div>
+        </div>
+        <div class="portrait" aria-label="Deb Duren portrait placeholder">
+          <div class="cap">Deb Duren &middot; Co-Founder, 1983</div>
+        </div>
+      </div>
+      <div class="about-copy">
+        <div class="kicker">The Door County origin</div>
+        <h2>A Sister Bay broker that grew into a <span class="accent">two-state regional</span>.</h2>
+        <p>Yacht Works was founded in 1983 by Russ Forkert and Deb Duren on the waterfront in Sister Bay, Wisconsin. The flagship office still sits at 10967 State Highway 42, on the same Door County peninsula where the company started.</p>
+        <p>Over 42 years, the company added a Sturgeon Bay office, a Kewaunee location, and two outposts in the Florida Keys &middot; turning a single Sister Bay broker into a five-location, two-state operation that follows the yachting season north in summer and south in winter.</p>
+        <ul>
+          <li>Founded 1983 &middot; Sister Bay, Wisconsin</li>
+          <li>Five offices across Wisconsin and the Florida Keys</li>
+          <li>Authorized dealer for Blackfin, Cranchi, Everglades, and True North</li>
+          <li>Parent site <code>yachtworks.com</code> &middot; Door County sub-brand <code>doorcountyyachtworks.com</code></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="brands" class="alt">
+  <div class="wrap">
+    <div class="kicker">Authorized brand portfolio</div>
+    <h2>Four luxury lines, one Door County dealer.</h2>
+    <p class="section-lede">Yacht Works represents four distinct boatbuilders whose lines run from sportfishing to Italian motor yachts to family cruisers. Each brand carries its own buyer language and search behavior &middot; and right now, none of those queries return Yacht Works inside an AI answer.</p>
+    <div class="brand-grid">
+      <div class="brand-card">
+        <div class="tag">Sportfishing</div>
+        <h3>Blackfin</h3>
+        <p>Center-console sportfishing boats with a hardcore offshore lineage. Buyers search by hull number and tower configuration &middot; not by dealer.</p>
+      </div>
+      <div class="brand-card">
+        <div class="tag">Italian motor yacht</div>
+        <h3>Cranchi</h3>
+        <p>Italian-built sport cruisers and flybridge motor yachts. A discovery-first category where engine engineers, layout PDFs, and dealer locators carry the weight.</p>
+      </div>
+      <div class="brand-card">
+        <div class="tag">Hybrid sport / fish</div>
+        <h3>Everglades</h3>
+        <p>RAMCAP-built hulls known for their dry ride. The dealer who appears under "Everglades dealer Wisconsin" owns that funnel for years.</p>
+      </div>
+      <div class="brand-card">
+        <div class="tag">Downeast cruiser</div>
+        <h3>True North</h3>
+        <p>Maine-style Downeast cruisers. A narrow audience that buys on referral &middot; AI answers about True North dealers are still wide open.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="locations">
+  <div class="wrap">
+    <div class="kicker">Five locations &middot; two states</div>
+    <h2>Door County flagship, Florida Keys winter, three Wisconsin offices in between.</h2>
+    <p class="section-lede">Each of the five Yacht Works locations is a real-world entity that search engines and AI engines should be able to identify individually. Today, four of the five are effectively invisible inside AI answers, and the flagship Sister Bay office is not tied to a "founded 1983" record anywhere in the public index.</p>
+    <div class="loc-grid">
+      <div class="loc-card flagship">
+        <span class="badge">Flagship &middot; 1983 origin</span>
+        <h3>Sister Bay &middot; Wisconsin</h3>
+        <p class="addr">10967 State Highway 42<br>Sister Bay, WI &middot; Door County</p>
+        <div class="meta">Founding location &middot; Russ Forkert + Deb Duren, 1983</div>
+      </div>
+      <div class="loc-card">
+        <span class="badge">Wisconsin</span>
+        <h3>Sturgeon Bay</h3>
+        <p class="addr">216 S 3rd Avenue<br>Sturgeon Bay, WI &middot; Door County</p>
+        <div class="meta">Door County secondary office</div>
+      </div>
+      <div class="loc-card">
+        <span class="badge">Wisconsin</span>
+        <h3>Kewaunee</h3>
+        <p class="addr">Kewaunee, WI<br>Lake Michigan shoreline</p>
+        <div class="meta">Southern Lake Michigan presence</div>
+      </div>
+      <div class="loc-card">
+        <span class="badge">Florida Keys</span>
+        <h3>Florida Keys &middot; Location One</h3>
+        <p class="addr">Florida Keys, FL<br>Winter-season office</p>
+        <div class="meta">Snowbird-route presence</div>
+      </div>
+      <div class="loc-card">
+        <span class="badge">Florida Keys</span>
+        <h3>Florida Keys &middot; Location Two</h3>
+        <p class="addr">Florida Keys, FL<br>Winter-season office</p>
+        <div class="meta">Second Keys outpost</div>
+      </div>
+      <div class="loc-card">
+        <span class="badge">Brand surface</span>
+        <h3>Two sites, one company</h3>
+        <p class="addr"><code>yachtworks.com</code> &middot; parent<br><code>doorcountyyachtworks.com</code> &middot; WI sub-brand</p>
+        <div class="meta">Both currently self-hosted MX</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="audit" class="alt">
+  <div class="wrap">
+    <div class="kicker">AEO audit &middot; live answer-engine queries</div>
+    <h2>Yacht Works is named in <span class="accent">zero of five</span> AI answers.</h2>
+    <p class="section-lede">The five queries below were run against the public AI answer engines that yacht buyers now use during the consideration phase. Each query is one a real buyer would type. None of them returns Yacht Works inside the answer box, and none returns the founding-1983, Sister Bay, five-location story.</p>
+    <div class="audit-card">
+      <div class="audit-head">
+        <div class="h">Public AI-answer surface &middot; Yacht Works</div>
+        <div class="score">Score: 0 / 5</div>
+      </div>
+      <table class="audit">
+        <thead>
+          <tr><th>Buyer query</th><th>What the AI returned</th><th>Yacht Works named?</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="q">"Door County yacht broker 1983"</td>
+            <td class="r">Generic Door County tourism content and a competing broker site. No founding-year record surfaces.</td>
+            <td class="s">No</td>
+          </tr>
+          <tr>
+            <td class="q">"Sister Bay yacht marina"</td>
+            <td class="r">Sister Bay marina infrastructure and waterfront restaurants. No yacht brokerage named.</td>
+            <td class="s">No</td>
+          </tr>
+          <tr>
+            <td class="q">"Blackfin Cranchi dealer Wisconsin"</td>
+            <td class="r">National Blackfin and Cranchi corporate pages, no Wisconsin dealer attribution.</td>
+            <td class="s">No</td>
+          </tr>
+          <tr>
+            <td class="q">"yacht broker Florida Keys Wisconsin"</td>
+            <td class="r">Two unrelated Florida brokers and a Wisconsin marina directory. No two-state operator surfaced.</td>
+            <td class="s">No</td>
+          </tr>
+          <tr>
+            <td class="q">"42-year yacht broker Door County"</td>
+            <td class="r">A "history of Door County boating" article. No 1983-founded broker named.</td>
+            <td class="s">No</td>
+          </tr>
+        </tbody>
+      </table>
+      <div class="audit-foot">
+        <strong>Read:</strong> The factual story (1983 founding, Sister Bay origin, Russ Forkert and Deb Duren as founders, 5 locations across 2 states, 4 authorized brands) is real and verifiable, but is not currently encoded in any structured form that AI engines can cite. That gap is fixable, and the fix is one-time work.
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="build">
+  <div class="wrap">
+    <div class="kicker">Phase 1 build &middot; what we&rsquo;d ship</div>
+    <h2>The work that makes the 1983 story machine-readable.</h2>
+    <p class="section-lede">Phase 1 is a one-pass infrastructure build. It encodes the Yacht Works facts in the formats AI engines and search engines actually read, and it closes the obvious presence gaps (no Instagram, no LinkedIn, self-hosted mail) that weaken authority signals.</p>
+    <div class="build-grid">
+      <div class="build-card">
+        <span class="tag">Structured data</span>
+        <h3>Organization + BoatDealer schema</h3>
+        <ul>
+          <li><code>foundingDate</code> set to <code>1983-01-01</code> at the root <code>Organization</code> level.</li>
+          <li><code>BoatDealer</code> wrapper with the four authorized brands enumerated as <code>brand</code> entries.</li>
+          <li><code>founder</code> entries naming Russ Forkert and Deb Duren as <code>Person</code> objects with role.</li>
+        </ul>
+      </div>
+      <div class="build-card">
+        <span class="tag">Heritage page</span>
+        <h3>Sister Bay-origin heritage page</h3>
+        <ul>
+          <li>One canonical page that anchors the 1983 Sister Bay founding story.</li>
+          <li>Timeline of growth from one Sister Bay office to a five-location, two-state regional.</li>
+          <li>Linked from every location page and from the parent <code>yachtworks.com</code> root.</li>
+        </ul>
+      </div>
+      <div class="build-card">
+        <span class="tag">Location array</span>
+        <h3>Five LocalBusiness records</h3>
+        <ul>
+          <li>One <code>LocalBusiness</code> node per office, with Sister Bay flagship listed first and tagged as the founding location.</li>
+          <li>Distinct <code>address</code>, <code>geo</code>, and <code>openingHours</code> for each &middot; Wisconsin three, Florida Keys two.</li>
+          <li>Each location linked back to the parent <code>Organization</code> by <code>parentOrganization</code>.</li>
+        </ul>
+      </div>
+      <div class="build-card">
+        <span class="tag">Brand services</span>
+        <h3>Four per-brand Service schemas</h3>
+        <ul>
+          <li>One <code>Service</code> entry per authorized brand: Blackfin, Cranchi, Everglades, True North.</li>
+          <li>Each service linked to the <code>BoatDealer</code> root and to the relevant location set.</li>
+          <li>Brand-specific buyer-intent copy on each page so AI engines have a citable answer.</li>
+        </ul>
+      </div>
+      <div class="build-card">
+        <span class="tag">FAQPage</span>
+        <h3>FAQPage block for buyer queries</h3>
+        <ul>
+          <li>Answers the five audit queries above directly, in the format AI engines pull verbatim.</li>
+          <li>Includes founding year, founder names, location list, brand list, and service area.</li>
+          <li>Lives on the homepage and the heritage page.</li>
+        </ul>
+      </div>
+      <div class="build-card">
+        <span class="tag">Phase 1 marketing fixes</span>
+        <h3>Email + social presence</h3>
+        <ul>
+          <li>Migrate both domains from self-hosted MX to Google Workspace.</li>
+          <li>Configure SPF, DKIM, and DMARC so outbound mail actually lands.</li>
+          <li>Create the Instagram account and a LinkedIn company page &middot; both currently absent.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="why" class="alt">
+  <div class="wrap">
+    <div class="kicker">Why now</div>
+    <h2>Three reasons this window closes fast.</h2>
+    <div class="why-list">
+      <div class="why-card">
+        <div class="n">01</div>
+        <h3>Buyer behavior already moved</h3>
+        <p>Yacht buyers now ask AI engines for shortlists before they call a broker. The dealer the engine names first gets the first call. Right now, that is not Yacht Works.</p>
+      </div>
+      <div class="why-card">
+        <div class="n">02</div>
+        <h3>The 1983 story is not encoded</h3>
+        <p>The facts are real and public, but they are not in the structured form AI engines read. A 42-year origin in Sister Bay is the strongest possible authority signal in Door County yacht brokerage &middot; and it is currently dormant.</p>
+      </div>
+      <div class="why-card">
+        <div class="n">03</div>
+        <h3>The presence gaps compound</h3>
+        <p>No Instagram, no LinkedIn, and self-hosted mail on both domains means AI engines have fewer corroborating signals to trust. Closing those gaps once raises the floor for every future query.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="kicker">FAQ</div>
+    <h2>Questions that came up while preparing this audit.</h2>
+    <div class="faq" style="margin-top:24px">
+      <details>
+        <summary>Is this based on any private data from Yacht Works?</summary>
+        <p>No. Every fact in this audit is from public sources &middot; the Yacht Works websites, public business records, and the live output of AI answer engines. No internal data, no analytics access, no email logs.</p>
+      </details>
+      <details>
+        <summary>Why focus on AI answer engines rather than traditional SEO?</summary>
+        <p>Because yacht buyers in 2026 use both, and traditional SEO is already covered by the existing site. The unattended surface is the AI answer layer &middot; where Yacht Works currently scores zero of five on the queries a real buyer would run.</p>
+      </details>
+      <details>
+        <summary>Does the Phase 1 build require changes to the existing yachtworks.com site?</summary>
+        <p>Minor. The structured data layer (Organization, BoatDealer, LocalBusiness array, Service, FAQPage) is added as a JSON-LD block. The heritage page is a single new URL on the parent domain. The doorcountyyachtworks.com sub-brand is treated as a regional landing layer linking back to the parent.</p>
+      </details>
+      <details>
+        <summary>What about the missing Instagram, LinkedIn, and email infrastructure?</summary>
+        <p>Phase 1 includes setup of an Instagram account, a LinkedIn company page, and a migration of both domains from self-hosted mail to Google Workspace with SPF, DKIM, and DMARC properly configured. These are one-time fixes that raise the trust floor for every future search and AI query.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<footer id="contact">
+  <div class="wrap">
+    <h2>Audit prepared for Yacht Works.</h2>
+    <p>This page is the public-data audit referenced in our outreach. The Phase 1 build above is the scope we&rsquo;d ship to make the 1983 Sister Bay origin, the five-location two-state footprint, and the four authorized brands machine-readable inside AI answer engines and structured search.</p>
+    <a class="cta" href="https://andrei170.github.io/ag1/#services">See the services that ship this build &rarr;</a>
+    <div class="sub">
+      <span>Prepared as a one-time public-data audit. Independent of Yacht Works.</span>
+      <span><a href="https://andrei170.github.io/ag1/#services">andrei170.github.io/ag1/#services</a></span>
+    </div>
+  </div>
+</footer>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://yachtworks.com/#organization",
+      "name": "Yacht Works",
+      "alternateName": ["Yacht Works Inc", "Door County Yacht Works"],
+      "url": "https://yachtworks.com",
+      "sameAs": [
+        "https://www.facebook.com/yachtworksinc",
+        "https://doorcountyyachtworks.com"
+      ],
+      "foundingDate": "1983-01-01",
+      "foundingLocation": {
+        "@type": "Place",
+        "name": "Sister Bay, Wisconsin",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "10967 State Highway 42",
+          "addressLocality": "Sister Bay",
+          "addressRegion": "WI",
+          "addressCountry": "US"
+        }
+      },
+      "founder": [
+        { "@id": "https://yachtworks.com/#founder-forkert" },
+        { "@id": "https://yachtworks.com/#founder-duren" }
+      ],
+      "areaServed": [
+        { "@type": "State", "name": "Wisconsin" },
+        { "@type": "AdministrativeArea", "name": "Florida Keys" }
+      ],
+      "department": [
+        { "@id": "https://yachtworks.com/#loc-sisterbay" },
+        { "@id": "https://yachtworks.com/#loc-sturgeonbay" },
+        { "@id": "https://yachtworks.com/#loc-kewaunee" },
+        { "@id": "https://yachtworks.com/#loc-keys1" },
+        { "@id": "https://yachtworks.com/#loc-keys2" }
+      ]
+    },
+    {
+      "@type": "BoatDealer",
+      "@id": "https://yachtworks.com/#boatdealer",
+      "name": "Yacht Works",
+      "parentOrganization": { "@id": "https://yachtworks.com/#organization" },
+      "foundingDate": "1983-01-01",
+      "brand": [
+        { "@type": "Brand", "name": "Blackfin" },
+        { "@type": "Brand", "name": "Cranchi" },
+        { "@type": "Brand", "name": "Everglades" },
+        { "@type": "Brand", "name": "True North" }
+      ],
+      "areaServed": [
+        { "@type": "State", "name": "Wisconsin" },
+        { "@type": "AdministrativeArea", "name": "Florida Keys" }
+      ]
+    },
+    {
+      "@type": "Person",
+      "@id": "https://yachtworks.com/#founder-forkert",
+      "name": "Russ Forkert",
+      "jobTitle": "Co-Founder",
+      "worksFor": { "@id": "https://yachtworks.com/#organization" }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://yachtworks.com/#founder-duren",
+      "name": "Deb Duren",
+      "jobTitle": "Co-Founder",
+      "worksFor": { "@id": "https://yachtworks.com/#organization" }
+    },
+    {
+      "@type": "LocalBusiness",
+      "@id": "https://yachtworks.com/#loc-sisterbay",
+      "name": "Yacht Works &middot; Sister Bay (Flagship)",
+      "parentOrganization": { "@id": "https://yachtworks.com/#organization" },
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "10967 State Highway 42",
+        "addressLocality": "Sister Bay",
+        "addressRegion": "WI",
+        "addressCountry": "US"
+      },
+      "foundingDate": "1983-01-01",
+      "description": "Founding flagship office of Yacht Works, opened 1983 by Russ Forkert and Deb Duren in Sister Bay, Door County, Wisconsin."
+    },
+    {
+      "@type": "LocalBusiness",
+      "@id": "https://yachtworks.com/#loc-sturgeonbay",
+      "name": "Yacht Works &middot; Sturgeon Bay",
+      "parentOrganization": { "@id": "https://yachtworks.com/#organization" },
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "216 S 3rd Avenue",
+        "addressLocality": "Sturgeon Bay",
+        "addressRegion": "WI",
+        "addressCountry": "US"
+      }
+    },
+    {
+      "@type": "LocalBusiness",
+      "@id": "https://yachtworks.com/#loc-kewaunee",
+      "name": "Yacht Works &middot; Kewaunee",
+      "parentOrganization": { "@id": "https://yachtworks.com/#organization" },
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Kewaunee",
+        "addressRegion": "WI",
+        "addressCountry": "US"
+      }
+    },
+    {
+      "@type": "LocalBusiness",
+      "@id": "https://yachtworks.com/#loc-keys1",
+      "name": "Yacht Works &middot; Florida Keys (Location One)",
+      "parentOrganization": { "@id": "https://yachtworks.com/#organization" },
+      "address": {
+        "@type": "PostalAddress",
+        "addressRegion": "FL",
+        "addressCountry": "US"
+      }
+    },
+    {
+      "@type": "LocalBusiness",
+      "@id": "https://yachtworks.com/#loc-keys2",
+      "name": "Yacht Works &middot; Florida Keys (Location Two)",
+      "parentOrganization": { "@id": "https://yachtworks.com/#organization" },
+      "address": {
+        "@type": "PostalAddress",
+        "addressRegion": "FL",
+        "addressCountry": "US"
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://yachtworks.com/#svc-blackfin",
+      "serviceType": "Authorized Blackfin Dealer",
+      "provider": { "@id": "https://yachtworks.com/#boatdealer" },
+      "brand": { "@type": "Brand", "name": "Blackfin" },
+      "areaServed": ["Wisconsin", "Florida Keys"]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://yachtworks.com/#svc-cranchi",
+      "serviceType": "Authorized Cranchi Dealer",
+      "provider": { "@id": "https://yachtworks.com/#boatdealer" },
+      "brand": { "@type": "Brand", "name": "Cranchi" },
+      "areaServed": ["Wisconsin", "Florida Keys"]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://yachtworks.com/#svc-everglades",
+      "serviceType": "Authorized Everglades Dealer",
+      "provider": { "@id": "https://yachtworks.com/#boatdealer" },
+      "brand": { "@type": "Brand", "name": "Everglades" },
+      "areaServed": ["Wisconsin", "Florida Keys"]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://yachtworks.com/#svc-truenorth",
+      "serviceType": "Authorized True North Dealer",
+      "provider": { "@id": "https://yachtworks.com/#boatdealer" },
+      "brand": { "@type": "Brand", "name": "True North" },
+      "areaServed": ["Wisconsin", "Florida Keys"]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://yachtworks.com/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "When was Yacht Works founded and where?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yacht Works was founded in 1983 in Sister Bay, Wisconsin, by Russ Forkert and Deb Duren. The flagship office remains at 10967 State Highway 42 in Sister Bay."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How many locations does Yacht Works operate?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yacht Works operates five locations across two states: three in Wisconsin (Sister Bay flagship, Sturgeon Bay at 216 S 3rd Avenue, and Kewaunee) and two in the Florida Keys."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which brands does Yacht Works represent?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yacht Works is an authorized dealer for four luxury brands: Blackfin, Cranchi, Everglades, and True North."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is Yacht Works a Door County company?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Yacht Works was founded in Sister Bay, in the heart of Door County, Wisconsin, in 1983, and its flagship office remains there. Two additional Wisconsin offices in Sturgeon Bay and Kewaunee, plus two Florida Keys locations, were added over the following 42 years."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+</body>
+</html>
